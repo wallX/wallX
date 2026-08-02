@@ -21,10 +21,7 @@ Outside of software engineering, I maintain an active lifestyle through weight t
 ### Currently Working On
 
 #### **[Personal Job Intelligence Platform & Scraper](https://github.com/wallX/Job-Repository)**
-To optimize my active job search, I am building a local job-aggregation and analysis platform using Streamlit, SQLite, Playwright, and LLM-driven evaluation. 
-
-* **Overview:** The system captures job postings from web sources, normalizes records in a local SQLite database, extracts structured metadata via automated scraping, and runs a CV-aware analysis pipeline to score fit, summarize roles, and generate tags.
-* **Purpose:** Built as an exploratory tool that provides a unified dashboard to analyze whether a role aligns with my profile, track active applications, and archive irrelevant listings.
+A system captures job postings from web sources, normalizes records in a local SQLite database, extracts structured metadata via automated scraping, and runs a CV-aware analysis pipeline to score fit, summarize roles, and generate tags.
 
 ---
 
@@ -35,7 +32,7 @@ To optimize my active job search, I am building a local job-aggregation and anal
 * **DevOps & Infrastructure:** Docker, IaC (Pulumi), Azure, GCP, CI/CD, Linux, Prometheus & Grafana
 * **Distributed Systems:** Multithreading, Asynchronous Processing, High-Performance Parallel Computing
 
----
+<!---
 
 ### Highlighted Projects
 
@@ -51,7 +48,7 @@ To optimize my active job search, I am building a local job-aggregation and anal
 
 #### [LU Factorization & Hardware Acceleration](https://github.com/wallX/FEUP_MEIC_CPA)
 * Implemented and evaluated sequential, OpenMP, and SYCL (CPU/GPU) algorithms to optimize heavy execution workloads, achieving a 4x speedup by offloading execution to the GPU.
-
+-->
 ---
 
 ### Education & Info
