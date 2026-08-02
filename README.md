@@ -18,9 +18,7 @@ Outside of software engineering, I maintain an active lifestyle through weight t
 
 ---
 
-### Currently Working On
-
-#### **[Personal Job Intelligence Platform & Scraper](https://github.com/wallX/Job-Repository)**
+### Currently Working On **[Personal Job Intelligence Platform & Scraper](https://github.com/wallX/Job-Repository)**
 A system captures job postings from web sources, normalizes records in a local SQLite database, extracts structured metadata via automated scraping, and runs a CV-aware analysis pipeline to score fit, summarize roles, and generate tags.
 
 ---
